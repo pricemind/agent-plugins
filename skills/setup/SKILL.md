@@ -29,6 +29,7 @@ A *channel* is one of the user's catalogs (a shop, a vendor catalog) that Pricem
 
 - **One channel:** use it without asking. Say which one it is in one line.
 - **Several channels:** show them as a short list (name, type, product count when available) and ask once which one to use. Keep that choice for the rest of the conversation; only switch when the user names another channel.
+- **No channels:** if `pricemind_create_channel` is available, offer to create one: ask for its type (shop or vendor), name, website, first competitor (shops only) and currency, then follow the tool's approval step. Without that tool, say channels are added in Pricemind.
 
 ## 3. Look at the data
 
