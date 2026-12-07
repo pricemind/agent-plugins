@@ -1,5 +1,5 @@
 {
-  "$comment": "Pricemind MCP tool names that skills may reference. Refresh with `node scripts/update-tools-lock.mjs` (needs PRICEMIND_MCP_TOKEN). Union of every principal's tools/list: pricemind_search_accounts and pricemind_list_account_channels are staff-only; pricemind_list_channels is for account-scoped connections.",
+  "$comment": "Pricemind MCP tool names that skills may reference. Refresh with `node scripts/update-tools-lock.mjs` (needs PRICEMIND_MCP_TOKEN). Union of every principal's tools/list: pricemind_search_accounts and pricemind_list_account_channels are staff-only; pricemind_list_channels is for account-scoped connections. pricemind_create_channel is only for connections that may create channels (PRI-1509).",
   "server": "https://mcp.pricemind.io/mcp",
   "updated": "2026-11-17",
   "source": "Pricemind MCP server tools/list for release 1.1.0, 2026-11-17",
@@ -16,7 +16,8 @@
   "principalSpecific": [
     "pricemind_search_accounts",
     "pricemind_list_account_channels",
-    "pricemind_list_channels"
+    "pricemind_list_channels",
+    "pricemind_create_channel"
   ],
   "nonTools": [
     "matching_job_id",
@@ -54,6 +55,7 @@
     "matching_start_run",
     "matching_stop_run",
     "matching_update_job",
+    "pricemind_create_channel",
     "pricemind_list_account_channels",
     "pricemind_list_channels",
     "pricemind_search_accounts",

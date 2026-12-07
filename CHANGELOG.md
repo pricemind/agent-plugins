@@ -2,6 +2,10 @@
 
 All notable changes to the Pricemind plugin. Versions follow [Semantic Versioning](https://semver.org/).
 
+## 1.1.2 (2026-12-07)
+
+- Setup offers to create a first channel when the account has none and the connection may create channels (`pricemind_create_channel`, PRI-1509). The tool shows the channel and asks before creating it; the new channel's crawl stays off until it is turned on in Pricemind.
+
 ## 1.1.1 (2026-11-17)
 
 Fixes from testing the chart view in a real Claude client.
